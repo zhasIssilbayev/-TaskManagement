@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: Task Management
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/task_service
+    username:
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
